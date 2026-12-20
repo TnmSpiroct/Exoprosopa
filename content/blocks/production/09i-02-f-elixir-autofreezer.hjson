@@ -77,7 +77,7 @@ research: {
   objectives: [
     {
       type: OnSector
-      preset: 19s-04-cliffside
+      preset: 19s-05-crest
     }
   ]
 }
