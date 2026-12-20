@@ -73,7 +73,7 @@ Check it on my profile. My username is tnmspiroctmain.<br><br>
 </div>
 
 - Campaign Sectors [onGoing]:
-  - Crest [Remake - onGoing]
+  - Crest -> Burntstone Range ☑
   - Defile ☑
   - Sear Fronts ☑
   - Waterfall ☑
